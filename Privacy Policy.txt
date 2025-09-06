@@ -1,0 +1,53 @@
+Privacy Policy
+
+Effective Date: September 6, 2025
+
+Test Quest (“we,” “our,” or “us”) respects your privacy and is committed to protecting it through this Privacy Policy. This policy explains how we collect, use, and share information when you use our Windows desktop application (“App”).
+
+1. Information We Collect
+We may collect the following types of information when you use the App:
+
+Personal Information: Information that can identify you personally, such as your name or email address, if you provide it voluntarily.
+
+Usage Information: Data on how you use the App, including features accessed, errors encountered, and app settings.
+
+Device Information: Details about your computer, such as operating system version, hardware configuration, and IP address.
+
+2. How We Use Your Information
+We use the information we collect for purposes including:
+
+Providing, maintaining, and improving the App.
+
+Responding to your questions or support requests.
+
+Analyzing usage patterns to improve app functionality.
+
+Sending updates, notifications, or other communications related to the App (if you consent to receive them).
+
+3. Data Sharing and Disclosure
+We do not sell or rent your personal information. We may share information in the following situations:
+
+With service providers: To help us operate or improve the App.
+
+Legal requirements: If required by law, regulation, or legal process.
+
+Business transfers: In connection with a merger, acquisition, or sale of assets.
+
+4. Data Security
+We implement reasonable technical and organizational measures to protect your information from unauthorized access, alteration, disclosure, or destruction. However, no method of electronic storage is 100% secure.
+
+5. Your Choices
+
+You may choose not to provide certain information, but this may limit your ability to use certain features of the App.
+
+You may opt-out of receiving promotional communications by following the instructions provided in those communications.
+
+6. Children’s Privacy
+The App is not intended for children under 13. We do not knowingly collect personal information from children.
+
+7. Changes to This Privacy Policy
+We may update this Privacy Policy from time to time. Any changes will be reflected by updating the “Effective Date.” We encourage you to review this policy periodically.
+
+8. Contact Us
+If you have questions or concerns about this Privacy Policy, please contact us at:
+testquest.official@outlook.com
